@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\Voter Eligibility and Categorization\bin\Debug\Voter Eligibility and Categorization.exe.config
+C:\Users\HP\source\repos\Voter Eligibility and Categorization\bin\Debug\Voter Eligibility and Categorization.exe
+C:\Users\HP\source\repos\Voter Eligibility and Categorization\bin\Debug\Voter Eligibility and Categorization.pdb
+C:\Users\HP\source\repos\Voter Eligibility and Categorization\obj\Debug\Voter Eligibility and Categorization.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Voter Eligibility and Categorization\obj\Debug\Voter Eligibility and Categorization.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Voter Eligibility and Categorization\obj\Debug\Voter Eligibility and Categorization.exe
+C:\Users\HP\source\repos\Voter Eligibility and Categorization\obj\Debug\Voter Eligibility and Categorization.pdb
